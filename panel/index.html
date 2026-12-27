@@ -1,0 +1,27 @@
+<!doctype html><html lang="tr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Satranç Reels Paneli</title>
+<style>
+body{margin:0;font-family:system-ui,sans-serif;color:#fff;background:linear-gradient(160deg,#3b1d6e,#0f0c32);min-height:100vh}
+header{padding:24px 16px;text-align:center}h1{margin:0 0 6px}
+main{display:grid;gap:16px;padding:16px;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));max-width:1200px;margin:auto}
+article{background:#ffffff14;border-radius:16px;padding:10px}
+video{width:100%;aspect-ratio:9/16;border-radius:10px;background:#000}
+p{margin:8px 2px;font-size:14px}
+a,button{display:block;width:100%;box-sizing:border-box;margin-top:6px;padding:10px;border:0;border-radius:10px;font:600 14px system-ui;text-align:center;cursor:pointer;text-decoration:none}
+a{background:#ffd60a;color:#1e1b2d}button{background:#ffffff26;color:#fff}
+</style></head><body>
+<header><h1>♞ Satranç Reels Paneli</h1><div id="n">Yükleniyor…</div></header><main id="m"></main>
+<script>
+fetch("videos.json?t="+Date.now()).then(r=>r.json()).then(list=>{
+  n.textContent=list.length+" video";
+  for(const v of list){
+    const c=document.createElement("article"),f="videos/"+v.id;
+    c.innerHTML=`<video controls playsinline preload="none" poster="${f}.jpg" src="${f}.mp4"></video>
+      <p>${v.date} · Zorluk ${v.rating} · ${v.theme}</p>
+      <a href="${f}.mp4" download="satranc_${v.id}.mp4">⬇ Videoyu indir</a><button>Açıklamayı kopyala</button>`;
+    const b=c.querySelector("button");
+    b.onclick=()=>navigator.clipboard.writeText(v.caption).then(()=>b.textContent="Kopyalandı ✓");
+    m.append(c);
+  }
+}).catch(()=>n.textContent="Video listesi okunamadı");
+</script></body></html>
