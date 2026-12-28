@@ -1,18 +1,5 @@
 [
  {
-  "PuzzleId": "UubBe",
-  "FEN": "3r1b2/4P3/1p4R1/pPkn1N2/7Q/2p4P/3q1PPK/8 b - - 0 45",
-  "Moves": "f8e7 g6c6 c5b5 h4c4",
-  "Rating": "1481",
-  "RatingDeviation": "77",
-  "Popularity": "96",
-  "NbPlays": "5137",
-  "Themes": "mate mateIn2 middlegame short triangleMate",
-  "GameUrl": "https://lichess.org/game/hazV7niL/black#90",
-  "OpeningTags": "",
-  "DailyDate": ""
- },
- {
   "PuzzleId": "3UJsg",
   "FEN": "8/1r3k2/3B3p/2P5/8/p1K4B/8/8 w - - 5 48",
   "Moves": "c5c6 a3a2 c6b7 a2a1q c3c4 a1a6",
