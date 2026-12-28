@@ -1,18 +1,5 @@
 [
  {
-  "PuzzleId": "aLwRl",
-  "FEN": "rn1q1rk1/pb4pp/1p2B3/2p1p3/3Pp3/2P1P1P1/PP2QPP1/R3K2R b KQ - 0 14",
-  "Moves": "g8h8 h1h7 h8h7 e2h5",
-  "Rating": "1266",
-  "RatingDeviation": "76",
-  "Popularity": "96",
-  "NbPlays": "15265",
-  "Themes": "attraction kingsideAttack mate mateIn2 middlegame sacrifice short",
-  "GameUrl": "https://lichess.org/game/nq3Kw8Zs/black#28",
-  "OpeningTags": "Queens_Pawn_Game Queens_Pawn_Game_Accelerated_London_System",
-  "DailyDate": ""
- },
- {
   "PuzzleId": "UubBe",
   "FEN": "3r1b2/4P3/1p4R1/pPkn1N2/7Q/2p4P/3q1PPK/8 b - - 0 45",
   "Moves": "f8e7 g6c6 c5b5 h4c4",
