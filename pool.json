@@ -1,18 +1,5 @@
 [
  {
-  "PuzzleId": "3UJsg",
-  "FEN": "8/1r3k2/3B3p/2P5/8/p1K4B/8/8 w - - 5 48",
-  "Moves": "c5c6 a3a2 c6b7 a2a1q c3c4 a1a6",
-  "Rating": "1627",
-  "RatingDeviation": "81",
-  "Popularity": "97",
-  "NbPlays": "8583",
-  "Themes": "advancedPawn crushing endgame exposedKing long promotion",
-  "GameUrl": "https://lichess.org/game/DOENV6Q6#95",
-  "OpeningTags": "",
-  "DailyDate": ""
- },
- {
   "PuzzleId": "X4KU9",
   "FEN": "2kr3r/pbp5/1p2p1n1/5p2/1PPq1P2/B2B2Pp/P1Q2R1K/3R4 w - - 0 27",
   "Moves": "d3f5 d4d1 f5e6 c8b8 c2d1 d8d1",
