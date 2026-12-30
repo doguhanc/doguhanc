@@ -1,18 +1,5 @@
 [
  {
-  "PuzzleId": "AdBAl",
-  "FEN": "rn4k1/pbq1bppp/1p2p3/2p1P3/1nP1N3/PQ1r1NP1/1P3PBP/R1B1R1K1 w - - 3 15",
-  "Moves": "b3a4 b7c6 a3b4 c6a4",
-  "Rating": "1477",
-  "RatingDeviation": "80",
-  "Popularity": "93",
-  "NbPlays": "2791",
-  "Themes": "crushing middlegame short trappedPiece",
-  "GameUrl": "https://lichess.org/game/o3bwqTb5#29",
-  "OpeningTags": "French_Defense French_Defense_Kings_Indian_Attack",
-  "DailyDate": ""
- },
- {
   "PuzzleId": "8io2n",
   "FEN": "5k2/pR6/3P4/6K1/P2r3p/8/8/8 b - - 0 39",
   "Moves": "d4a4 b7b8 f8f7 d6d7",
