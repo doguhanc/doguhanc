@@ -1,18 +1,5 @@
 [
  {
-  "PuzzleId": "bbltV",
-  "FEN": "2k5/pp3ppp/2p1p3/4P3/q2r1PP1/7P/3KQ3/1R2R3 w - - 0 28",
-  "Moves": "d2c1 d4c4 e2c4 a4c4",
-  "Rating": "1613",
-  "RatingDeviation": "78",
-  "Popularity": "96",
-  "NbPlays": "5113",
-  "Themes": "advantage endgame queensideAttack short",
-  "GameUrl": "https://lichess.org/game/frhqG5C7#55",
-  "OpeningTags": "",
-  "DailyDate": ""
- },
- {
   "PuzzleId": "d8KXf",
   "FEN": "r4rk1/1b2Rppp/8/pp1q4/8/1P1P2N1/1P3PPP/R2Q2K1 w - - 1 20",
   "Moves": "f2f3 d5c5 d3d4 c5e7",
