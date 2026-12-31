@@ -1,18 +1,5 @@
 [
  {
-  "PuzzleId": "haGvQ",
-  "FEN": "8/8/1R5P/6k1/5p2/1P2p3/2b1K1P1/8 w - - 4 45",
-  "Moves": "e2f3 c2d1 f3e4 e3e2",
-  "Rating": "1614",
-  "RatingDeviation": "81",
-  "Popularity": "97",
-  "NbPlays": "43266",
-  "Themes": "advancedPawn crushing endgame master short",
-  "GameUrl": "https://lichess.org/game/eO0WsWW3#89",
-  "OpeningTags": "",
-  "DailyDate": ""
- },
- {
   "PuzzleId": "bbltV",
   "FEN": "2k5/pp3ppp/2p1p3/4P3/q2r1PP1/7P/3KQ3/1R2R3 w - - 0 28",
   "Moves": "d2c1 d4c4 e2c4 a4c4",
