@@ -1,18 +1,5 @@
 [
  {
-  "PuzzleId": "d8KXf",
-  "FEN": "r4rk1/1b2Rppp/8/pp1q4/8/1P1P2N1/1P3PPP/R2Q2K1 w - - 1 20",
-  "Moves": "f2f3 d5c5 d3d4 c5e7",
-  "Rating": "1470",
-  "RatingDeviation": "75",
-  "Popularity": "94",
-  "NbPlays": "28192",
-  "Themes": "crushing fork middlegame short",
-  "GameUrl": "https://lichess.org/game/qs7ZVgGW#39",
-  "OpeningTags": "",
-  "DailyDate": ""
- },
- {
   "PuzzleId": "E3xYX",
   "FEN": "2rq1b1r/3Qnkpp/p1pNpp2/8/8/7P/3B1PP1/3R2K1 b - - 5 25",
   "Moves": "f7g8 d7e6",
